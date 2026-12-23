@@ -14,3 +14,9 @@ Aprender a organizar projetos, guardar ficheiros e desenvolver competências dig
 ## Estado
 
 Projeto em fase de aprendizagem.
+## O que já aprendi
+
+- Criar uma conta GitHub.
+- Criar um repositório.
+- Editar ficheiros.
+- Guardar alterações através de commits.
